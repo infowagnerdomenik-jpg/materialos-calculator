@@ -1,6 +1,6 @@
 # Entwicklung: m3e-qt – Material 3 Expressive mit Qt
 
-(Englische Übersicht für GitHub: `README.md`.)
+Englische Fassung: [`DEVELOPMENT.md`](DEVELOPMENT.md)
 
 Testprojekt: dieselbe M3E-Bibliothek wie `../m3e`, aber mit **Qt Quick (QML)** statt Flutter.
 Die **Rust-Kerne aus m3e werden unverändert benutzt** (Farben, Formen, Federn, Maße, SVG, Android-System-
@@ -30,7 +30,7 @@ tools/build-flatpak.sh Flatpak (KDE-Laufzeit, baut ohne Netz)
 tools/build-windows.sh Windows-Setup (von Linux aus: mingw64-Qt + NSIS, 55 Sprachen)
 tools/release-name.sh  Dateinamen der Pakete (materialos-rechner-vX.X.X…, siehe apps/rechner/CMakeLists.txt)
 tools/source-tarball.sh Quellpaket (m3e-qt + nötige Teile aus m3e)
-tools/install-linux.sh Linux: bauen und „Rechner“ ins Startmenü eintragen, Rechner-Taste (ohne root; --remove)
+tools/install-linux.sh Linux: bauen und „Rechner (Dev)“ ins Startmenü eintragen (ohne root; --remove)
 tools/test.sh          alles prüfen: Rust-Tests, Linux-Build, Start ohne QML-Fehler
 tools/shot.sh          Prüfhilfe: ohne Bildschirm starten, Skript ausführen, Bild speichern
                        (M3E_TOUCH='x1,y1,x2,y2' wischt bzw. drückt lang mit echten Touch-Ereignissen)

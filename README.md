@@ -67,7 +67,7 @@ stay on your device.
 ## Under the hood
 
 The calculator's logic is written in **Rust**, the interface in **Qt 6 / QML** with its own Material 3
-Expressive components. To build it yourself, see [`docs/ENTWICKLUNG.md`](docs/ENTWICKLUNG.md) (German).
+Expressive components. To build it yourself, see [`docs/DEVELOPMENT.md`](docs/DEVELOPMENT.md) ([German](docs/ENTWICKLUNG.md)).
 
 ## License
 
