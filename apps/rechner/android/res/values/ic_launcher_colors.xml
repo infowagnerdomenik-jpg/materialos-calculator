@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material You aus #0B57D0: Icon-Grund = primary-container (dunkles Schema), Startbild = surface -->
+    <color name="ic_launcher_background">#455274</color>
+    <color name="startbild_hintergrund">#FAF8FE</color>
+</resources>

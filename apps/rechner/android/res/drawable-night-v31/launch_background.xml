@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Startbild ab Android 12: gleiche Farbe wie der System-Startbildschirm (LaunchTheme), damit der Übergang
+     zum Qt-Startbild (android.app.splash_screen_drawable) nicht springt. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/system_neutral1_900" />
+    <item android:width="160dp" android:height="160dp" android:gravity="center" android:drawable="@drawable/ic_splash" />
+</layer-list>

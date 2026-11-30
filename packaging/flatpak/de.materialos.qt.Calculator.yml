@@ -1,0 +1,37 @@
+# MaterialOS Rechner – Flatpak. Ohne Netz, ohne Dateizugriff: nur ein Fenster (Wayland, sonst X11).
+# Bau: tools/build-flatpak.sh (Quellpaket von tools/source-tarball.sh)
+id: de.materialos.qt.Calculator
+runtime: org.kde.Platform
+runtime-version: '6.10'
+sdk: org.kde.Sdk
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: materialos-rechner
+finish-args:
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --share=ipc
+  - --device=dri
+modules:
+  - name: materialos-rechner
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/materialos-rechner/cargo
+    build-commands:
+      - cmake -S m3e-qt -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DRECHNER_TEST_HOOKS=OFF -DM3E_ROOT="$PWD/m3e"
+      - cmake --build build
+      - install -Dm755 build/apps/rechner/rechner /app/bin/materialos-rechner
+      - install -Dm644 m3e-qt/apps/rechner/icon/rechner-rund.svg /app/share/icons/hicolor/scalable/apps/de.materialos.qt.Calculator.svg
+      - mkdir -p /app/share/applications /app/share/metainfo
+      - sh m3e-qt/tools/desktop-entry.sh materialos-rechner de.materialos.qt.Calculator "$PWD/m3e" > /app/share/applications/de.materialos.qt.Calculator.desktop
+      - install -Dm644 -t /app/share/licenses/de.materialos.qt.Calculator m3e-qt/LICENSE m3e-qt/THIRD_PARTY.md m3e-qt/LICENSES/*
+      - sed -e "s/@VERSION@/$(cat VERSION)/" -e "s/@DATE@/$(date +%F)/" m3e-qt/packaging/linux/de.materialos.qt.Calculator.metainfo.xml > /app/share/metainfo/de.materialos.qt.Calculator.metainfo.xml
+    sources:
+      - type: archive
+        path: '%%TARBALL%%'
+        sha256: '%%SHA256%%'
+      - type: inline
+        dest-filename: VERSION
+        contents: '%%VERSION%%'

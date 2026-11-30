@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Erzeugt von apps/rechner/icon-vorschlaege/erzeuge.py (Schalter „android“) – nicht von Hand ändern. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/startbild_hintergrund" />
+    <item android:width="160dp" android:height="160dp" android:gravity="center" android:drawable="@drawable/ic_splash" />
+</layer-list>

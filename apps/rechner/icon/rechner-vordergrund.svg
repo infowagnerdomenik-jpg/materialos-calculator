@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <!-- Rechner-Icon (adaptives Raster: 108, sichtbar Kreis r 36 um 54,54). Erzeugt von icon-vorschlaege/erzeuge.py. -->
+  <path d="M38.118 29.927 H42.794 A9.706 9.706 0 0 1 52.500 39.633 V42.794 A9.706 9.706 0 0 1 42.794 52.500 H38.118 A9.706 9.706 0 0 1 28.411 42.794 V39.633 A9.706 9.706 0 0 1 38.118 29.927 Z" fill="#B9C6EE"/>
+  <path d="M35.715,41.213 L45.196,41.213" fill="none" stroke="#333F61" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M65.206 29.927 H69.882 A9.706 9.706 0 0 1 79.589 39.633 V42.794 A9.706 9.706 0 0 1 69.882 52.500 H65.206 A9.706 9.706 0 0 1 55.500 42.794 V39.633 A9.706 9.706 0 0 1 65.206 29.927 Z" fill="#B9C6EE"/>
+  <path d="M63.924,37.593 L71.165,44.834" fill="none" stroke="#333F61" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M63.924,44.834 L71.165,37.593" fill="none" stroke="#333F61" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M38.118 55.500 H42.794 A9.706 9.706 0 0 1 52.500 65.206 V68.367 A9.706 9.706 0 0 1 42.794 78.073 H38.118 A9.706 9.706 0 0 1 28.411 68.367 V65.206 A9.706 9.706 0 0 1 38.118 55.500 Z" fill="#B9C6EE"/>
+  <path d="M35.715,66.787 L45.196,66.787" fill="none" stroke="#333F61" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M40.456,62.046 L40.456,71.527" fill="none" stroke="#333F61" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M65.206 55.500 H69.882 A9.706 9.706 0 0 1 79.589 65.206 V68.367 A9.706 9.706 0 0 1 69.882 78.073 H65.206 A9.706 9.706 0 0 1 55.500 68.367 V65.206 A9.706 9.706 0 0 1 65.206 55.500 Z" fill="#F2DEFF"/>
+  <path d="M62.804,64.511 L72.285,64.511" fill="none" stroke="#5F4B73" stroke-width="2.935" stroke-linecap="round"/>
+  <path d="M62.804,69.062 L72.285,69.062" fill="none" stroke="#5F4B73" stroke-width="2.935" stroke-linecap="round"/>
+</svg>

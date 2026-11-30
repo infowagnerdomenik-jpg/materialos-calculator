@@ -1,0 +1,27 @@
+[package]
+name = "m3eqt-native"
+description = "Bündelt die Rust-Kerne aus m3e (m3e-core, rechner-core) zu einer statischen Bibliothek für Qt"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+# Eigener Arbeitsbereich: m3e-qt ist ein eigenes Projekt neben m3e (m3e selbst bleibt unverändert).
+[workspace]
+
+[lib]
+name = "m3eqt_native"
+# Statisch: alle Rust-Teile landen in der einen App-Bibliothek, nur eine Rust-Laufzeit im Prozess.
+crate-type = ["staticlib"]
+path = "src/lib.rs"
+
+[dependencies]
+m3e-core = { path = "../../m3e/crates/m3e-core" }
+rechner-core = { path = "../../m3e/apps/rechner/native" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+# m3e_system fängt Fehler mit catch_unwind ab – dafür braucht es „unwind“
+panic = "unwind"

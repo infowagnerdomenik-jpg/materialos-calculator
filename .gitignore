@@ -1,0 +1,8 @@
+build/
+target/
+native/target/
+
+# Passwort des Android-Schlüssels – nie hochladen
+tools/signing.local.sh
+*.jks
+*.keystore

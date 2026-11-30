@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>de.materialos.qt.Calculator</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Calculator</name>
+  <name xml:lang="de">Rechner</name>
+  <summary>Material 3 Expressive calculator</summary>
+  <summary xml:lang="de">Rechner im Stil von Material 3 Expressive</summary>
+  <description>
+    <p>A calculator in Material 3 Expressive with history, memory (MS, M+, M−, MR, MC), scientific functions
+      and endlessly scrollable results. No internet, no permissions.</p>
+    <p xml:lang="de">Ein Rechner in Material 3 Expressive mit Verlauf, Zahlenspeicher (MS, M+, M−, MR, MC),
+      wissenschaftlichen Funktionen und endlos scrollbaren Ergebnissen. Ohne Internet, ohne Berechtigungen.</p>
+  </description>
+  <launchable type="desktop-id">de.materialos.qt.Calculator.desktop</launchable>
+  <developer id="de.materialos">
+    <name>MaterialOS</name>
+  </developer>
+  <categories>
+    <category>Utility</category>
+    <category>Calculator</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>
