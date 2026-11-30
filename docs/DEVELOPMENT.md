@@ -1,6 +1,6 @@
 # Development
 
-German version: [`ENTWICKLUNG.md`](ENTWICKLUNG.md)
+Deutsch: [ENTWICKLUNG.md](ENTWICKLUNG.md)
 
 MaterialOS Calculator is built from one codebase for Android, Linux and Windows: all logic in **Rust**,
 the interface in **Qt Quick (QML)** with its own Material 3 Expressive components (the "M3E" library).

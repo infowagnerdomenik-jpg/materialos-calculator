@@ -1,6 +1,6 @@
 # Entwicklung: m3e-qt – Material 3 Expressive mit Qt
 
-Englische Fassung: [`DEVELOPMENT.md`](DEVELOPMENT.md)
+English: [DEVELOPMENT.md](DEVELOPMENT.md)
 
 Testprojekt: dieselbe M3E-Bibliothek wie `../m3e`, aber mit **Qt Quick (QML)** statt Flutter.
 Die **Rust-Kerne aus m3e werden unverändert benutzt** (Farben, Formen, Federn, Maße, SVG, Android-System-
