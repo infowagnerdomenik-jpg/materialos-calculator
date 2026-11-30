@@ -82,9 +82,6 @@ only on your device (Android: app data · Linux: `~/.local/share/m3e` · Flatpak
 | Bridge | a thin C++ layer that only connects Qt and Rust (no logic) |
 | Android extras | two small Java classes (splash screen, predictive back) – no androidx, no Kotlin |
 
-Material 3 Expressive comes from MaterialOS's own component library (M3E), which is shared with other
-MaterialOS apps.
-
 ### Building from source
 
 Requirements: Qt 6.9 or newer, Rust (stable), CMake, Ninja, a C++20 compiler. Android additionally needs
