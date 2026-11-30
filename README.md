@@ -5,7 +5,23 @@ and a Qt/QML interface. Modelled on Google's calculator, made to feel at home on
 
 **No internet. No permissions. No telemetry. No third-party app libraries.**
 
-<!-- Screenshots: docs/screenshots/… (Android, Linux, Windows) -->
+## Screenshots
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![Result](docs/screenshots/01-result.png) | ![Input](docs/screenshots/02-input.png) | ![Scientific](docs/screenshots/10-scientific.png) | ![History](docs/screenshots/11-history.png) |
+| Result | Input with preview | Scientific functions | History |
+| ![Design](docs/screenshots/05-design.png) | ![Custom colour](docs/screenshots/06-custom-color.png) | ![Light](docs/screenshots/08-design-light.png) | ![Extra dark](docs/screenshots/16-extra-dark.png) |
+| Design settings | Custom colour | Light theme | Extra dark (AMOLED) |
+
+![Landscape](docs/screenshots/12-landscape.png)
+
+| | | |
+|:---:|:---:|:---:|
+| ![Menu](docs/screenshots/03-menu.png) | ![Languages](docs/screenshots/04-language.png) | ![Small window](docs/screenshots/15-small-window-scientific.png) |
+| Menu | 80 languages | Small window |
+
+More in [`docs/screenshots/`](docs/screenshots/).
 
 ## Features
 
